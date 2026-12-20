@@ -4,4 +4,8 @@ public class Age
     {
         return age >= 18;
     }
+    public bool ValidateChildAge(int age)
+    {
+        return age >= 2 && age <= 13;
+    }
 }
